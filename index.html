@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Humsafar – Find your companion for the road ahead</title>
+<meta name="claude:search" content="Landing page for Humsafar, a travel companion platform in India that connects solo travellers heading to the same destination or from the same city. Visitors read how it works and the safety promises, then join an email waitlist. Calm blue-green design. Similar to travel buddy finders and group trip boards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F8F7; --surface:#FFFFFF; --ink:#10302F; --muted:#4A6361;
+  --line:#D5E1DE; --brand:#1F6F6B; --brand-ink:#FFFFFF; --accent:#E8A33D; --soft:#E4EFEC;
+  --head:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0D1F1F; --surface:#142B2A; --ink:#EAF3F1; --muted:#9DB8B4;
+    --line:#274442; --brand:#58B8B0; --brand-ink:#0A1A19; --accent:#F0B550; --soft:#183533;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0D1F1F; --surface:#142B2A; --ink:#EAF3F1; --muted:#9DB8B4;
+  --line:#274442; --brand:#58B8B0; --brand-ink:#0A1A19; --accent:#F0B550; --soft:#183533;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.logo{font-family:var(--head);font-weight:700;font-size:1.35rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.logo span{color:var(--brand)}
+.nav a{color:var(--muted);text-decoration:none;font-size:.95rem;margin-left:20px}
+.nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:var(--head);line-height:1.12;letter-spacing:-.02em;margin:0}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:34px 0 64px}
+h1{font-size:clamp(2.3rem,5.4vw,3.7rem);font-weight:700}
+.lead{color:var(--muted);font-size:1.15rem;max-width:34em;margin:18px 0 26px}
+form{display:flex;gap:10px;flex-wrap:wrap;max-width:460px}
+input[type=email]{flex:1 1 220px;min-width:0;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:inherit}
+input[type=email]:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button{padding:14px 22px;border:0;border-radius:10px;background:var(--brand);color:var(--brand-ink);font:inherit;font-weight:600;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+.note{font-size:.9rem;color:var(--muted);margin:10px 0 0;width:100%}
+#msg{font-size:.95rem;margin:12px 0 0;min-height:1.4em;max-width:460px}
+#msg.ok{color:var(--brand);font-weight:600}
+#msg.err{color:#B3402F}
+.btn{display:inline-block;padding:14px 26px;border-radius:10px;background:var(--brand);color:var(--brand-ink);font-weight:600;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.soon{display:inline-block;margin-left:10px;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--brand);font-family:var(--body);font-size:.78rem;font-weight:600;letter-spacing:0;vertical-align:middle}
+.map{background:var(--soft);border-radius:20px;padding:10px}
+.map svg{display:block;width:100%;height:auto}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-bottom:12px}
+.sub{color:var(--muted);max-width:38em;margin:0 0 30px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;list-style:none;padding:0;margin:0;counter-reset:s}
+.steps li{counter-increment:s;padding-top:16px;border-top:3px solid var(--brand)}
+.steps li::before{content:"Step " counter(s);font-size:.85rem;color:var(--muted);display:block;margin-bottom:6px}
+.steps h3{font-size:1.25rem;margin-bottom:6px}
+.steps p{margin:0;color:var(--muted)}
+.safety{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px}
+.safety div{padding:18px 0;border-bottom:1px solid var(--line)}
+.safety h3{font-size:1.15rem;margin-bottom:4px}
+.safety p{margin:0;color:var(--muted)}
+.cta{background:var(--brand);color:var(--brand-ink);border-radius:22px;padding:44px 28px;text-align:center;margin:20px 0 56px}
+.cta h2{margin-bottom:10px}
+.cta p{margin:0 auto 22px;max-width:32em;opacity:.92}
+.cta a{display:inline-block;background:var(--brand-ink);color:var(--brand);text-decoration:none;font-weight:600;padding:13px 24px;border-radius:10px}
+.wishes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.wishes li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:1rem;line-height:1.45}
+.wishes strong{font-family:var(--head);font-weight:700}
+.wishes .who{display:block;margin-top:8px;color:var(--brand);font-weight:600;font-size:.95rem}
+.wishes .when{display:block;color:var(--muted);font-size:.9rem;margin-top:2px}
+footer{padding:0 0 36px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media (max-width:820px){
+  .hero{grid-template-columns:1fr;padding-top:10px}
+  .steps,.safety{grid-template-columns:1fr}
+  .nav a:not(:last-child){display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="logo" href="#top">Hum<span>safar</span></a>
+    <nav class="nav"><a href="#how">How it works</a><a href="#safety">Safety</a><a href="#join">Join the waitlist</a></nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>Find your Humsafar for the road ahead.</h1>
+        <p class="lead">Humsafar connects people who want to visit the same place, or travel from the same city, so a trip never has to wait for a partner.</p>
+        <div id="join">
+          <a class="btn joinlink" href="#">Join the waitlist</a>
+          <p class="note">Takes under a minute. Only your email is required, and no phone number.</p>
+        </div>
+        <p id="msg" role="status" aria-live="polite"></p>
+      </div>
+      <div class="map" aria-hidden="true">
+        <svg viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg">
+          <path d="M70 290 C 140 240, 170 170, 300 96" fill="none" stroke="var(--brand)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+          <path d="M350 300 C 340 230, 330 160, 306 104" fill="none" stroke="var(--brand)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+          <path d="M60 130 C 130 130, 220 110, 290 92" fill="none" stroke="var(--brand)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+          <circle cx="70" cy="290" r="13" fill="var(--surface)" stroke="var(--brand)" stroke-width="3"/>
+          <circle cx="350" cy="300" r="13" fill="var(--surface)" stroke="var(--brand)" stroke-width="3"/>
+          <circle cx="60" cy="130" r="13" fill="var(--surface)" stroke="var(--brand)" stroke-width="3"/>
+          <circle cx="302" cy="98" r="24" fill="var(--accent)"/>
+          <circle cx="302" cy="98" r="9" fill="var(--surface)"/>
+          <g font-family="Source Sans 3, Segoe UI, sans-serif" font-size="16" fill="var(--ink)">
+            <text x="92" y="318">Pune</text>
+            <text x="318" y="334">Mumbai</text>
+            <text x="30" y="166">Delhi</text>
+            <text x="252" y="148" font-weight="600">Same destination</text>
+          </g>
+          <g transform="translate(78 54)">
+            <rect width="132" height="32" rx="16" fill="var(--surface)" stroke="var(--line)"/>
+            <path d="M16 16 l5 5 l9 -10" fill="none" stroke="var(--brand)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <text x="40" y="21" font-family="Source Sans 3, Segoe UI, sans-serif" font-size="14" fill="var(--ink)">Safety first</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <section id="wishes-section">
+      <h2>Where people want to go</h2>
+      <p class="sub">Real wishes from people on the waitlist. See a trip you like? Join, and we’ll help you find each other.</p>
+      <ul id="wishes" class="wishes"></ul>
+      <p id="wishes-empty" class="sub">Be the first to add where you want to go.</p>
+    </section>
+
+    <section id="how">
+      <h2>From “I wish I could go” to “we’re going”</h2>
+      <p class="sub">Plan a trip your way, then meet people whose plans line up with yours.</p>
+      <ol class="steps">
+        <li><h3>Share your plan</h3><p>Add where you want to go, roughly when, your budget and your pace. Flexible dates are fine.</p></li>
+        <li><h3>See who fits</h3><p>We suggest travellers with the same destination or travel window, and people leaving from your city.</p></li>
+        <li><h3>Meet, then decide</h3><p>Chat or call first. You choose how to stay in touch, and you only commit when it feels right.</p></li>
+      </ol>
+    </section>
+
+    <section id="safety">
+      <h2>Built for trust, not just matching</h2>
+      <p class="sub">Travelling with someone new should feel safe from the first message.</p>
+      <div class="safety">
+        <div><h3>Verified profiles<span class="soon">Coming soon</span></h3><p>Government ID and a selfie check before anyone can join a trip.</p></div>
+        <div><h3>Women-friendly options<span class="soon">Coming soon</span></h3><p>Choose to match with women only, or with a group you’re comfortable with.</p></div>
+        <div><h3>Reviews after every trip</h3><p>Honest ratings from past travel companions help you see who’s reliable.</p></div>
+        <div><h3>Share your trip with family</h3><p>Send your plan and companions’ details to someone you trust.</p></div>
+        <div><h3>Block and report, always</h3><p>Leave any conversation at any time, and tell us if something feels wrong.</p></div>
+        <div><h3>Your details stay yours</h3><p>You decide what to share and when. We never publish your contact details.</p></div>
+      </div>
+    </section>
+
+    <div class="cta">
+      <h2>Be among the first travellers.</h2>
+      <p>We’re opening Humsafar to a small group first. Join the waitlist and help shape how it works.</p>
+      <a class="joinlink" href="#">Join the waitlist</a>
+    </div>
+  </main>
+
+  <footer><span>© Humsafar. Travel together.</span><span>Made in India</span></footer>
+</div>
+
+<script>
+(function(){
+  // Paste your Google Form link here (Send > link icon), between the quotes.
+  var FORM_URL = "https://forms.gle/UQCyKp625q3M951n9";
+  // Paste the published CSV link of your public Google Sheet tab here (name, destination, when).
+  var WISHES_CSV = "";
+  var msg = document.getElementById("msg");
+  function parseCSV(t){
+    var rows = [], row = [], f = "", q = false;
+    for(var i = 0; i < t.length; i++){
+      var c = t[i];
+      if(q){ if(c === '"'){ if(t[i+1] === '"'){ f += '"'; i++; } else q = false; } else f += c; }
+      else if(c === '"') q = true;
+      else if(c === ","){ row.push(f); f = ""; }
+      else if(c === "\n" || c === "\r"){ if(c === "\r" && t[i+1] === "\n") i++; row.push(f); rows.push(row); row = []; f = ""; }
+      else f += c;
+    }
+    if(f || row.length){ row.push(f); rows.push(row); }
+    return rows;
+  }
+  function clip(s){ s = (s || "").trim(); return s.length > 40 ? s.slice(0, 40) : s; }
+  function loadWishes(){
+    if(!WISHES_CSV) return;
+    fetch(WISHES_CSV).then(function(r){ return r.text(); }).then(function(t){
+      var all = parseCSV(t).slice(1).filter(function(r){ return r[1] && r[1].trim(); });
+      if(!all.length) return;
+      var groups = {}, order = [];
+      all.forEach(function(r){
+        var key = clip(r[1]).toLowerCase() + "|" + clip(r[2]).toLowerCase();
+        if(!groups[key]){ groups[key] = {place: clip(r[1]), when: clip(r[2]), names: []}; order.push(key); }
+        groups[key].names.push(clip(r[0]) || "A traveller");
+      });
+      var ul = document.getElementById("wishes");
+      order.slice(-12).reverse().forEach(function(k){
+        var g = groups[k], li = document.createElement("li");
+        var p = document.createElement("strong"); p.textContent = g.place; li.appendChild(p);
+        if(g.when){ var w = document.createElement("span"); w.className = "when"; w.textContent = g.when; li.appendChild(w); }
+        var n = g.names, shown = n.slice(0, 3), text;
+        if(n.length > 3) text = shown.join(", ") + " and " + (n.length - 3) + " more want to go";
+        else if(n.length === 1) text = n[0] + " wants to go";
+        else text = shown.slice(0, -1).join(", ") + " and " + shown[shown.length - 1] + " want to go";
+        var who = document.createElement("span"); who.className = "who"; who.textContent = text; li.appendChild(who);
+        ul.appendChild(li);
+      });
+      document.getElementById("wishes-empty").hidden = true;
+    }).catch(function(){});
+  }
+  loadWishes();
+  var links = document.querySelectorAll(".joinlink");
+  for(var i = 0; i < links.length; i++){
+    var a = links[i];
+    if(FORM_URL){
+      a.href = FORM_URL; a.target = "_blank"; a.rel = "noopener";
+    } else {
+      a.addEventListener("click", function(e){
+        e.preventDefault();
+        msg.textContent = "The waitlist form isn’t connected yet. Add your Google Form link to start collecting emails.";
+        msg.className = "err";
+        document.getElementById("top").scrollIntoView();
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
